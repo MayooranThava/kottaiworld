@@ -48,6 +48,24 @@ RSDW_DATA_ROOT=/path/to/copy pnpm --filter @kottaiworld/collector dev
 COLLECTOR_URL=http://127.0.0.1:4100 pnpm --filter @kottaiworld/web dev
 ```
 
+## Enrichment report (Phase A extras)
+
+The save snapshot does not include live players yet. You can still derive useful
+ops intel from what Phase A already collects:
+
+```bash
+# From published copy (works offline)
+pnpm enrich
+
+# From live collector (PC with Docker)
+pnpm enrich:fetch
+# or on Windows: .\scripts\fetch-enrich-snapshot.ps1
+```
+
+Writes `logs/enrichment.json` with ranked holdings, growth vs last publish,
+uptime SLA, and **suggested player pins** at holding centroids (rename nicknames,
+then feed into the sanitize `players` array).
+
 ## Later
 
 - **Phase B** — RSDWServerAPI for live players / positions
