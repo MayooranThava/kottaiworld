@@ -1,7 +1,7 @@
 {
   "source": "published",
-  "publishedAtIso": "2026-12-18T12:00:06.311Z",
-  "collectedAtIso": "2026-12-18T11:58:43.489Z",
+  "publishedAtIso": "2026-12-18T16:00:04.552Z",
+  "collectedAtIso": "2026-12-18T15:58:34.244Z",
   "serverName": "KottaiServer",
   "configuredWorld": "KottaiWorld",
   "mode": "live",
@@ -13,16 +13,16 @@
     },
     {
       "fileName": "KottaiWorld.sav",
-      "sizeBytes": 7160533,
-      "mtimeIso": "2026-12-18T11:57:16.978Z"
+      "sizeBytes": 7160529,
+      "mtimeIso": "2026-12-18T15:53:47.702Z"
     }
   ],
   "primary": {
     "fileName": "KottaiWorld.sav",
     "worldName": "KottaiWorld",
     "worldMapName": "L_World",
-    "savedAtIso": "2026-12-18T11:57:16.939Z",
-    "fileSizeBytes": 7160533,
+    "savedAtIso": "2026-12-18T15:53:47.685Z",
+    "fileSizeBytes": 7160529,
     "pieceCount": 1498,
     "blueprintCount": 81,
     "blueprints": [
@@ -128,178 +128,6 @@
     "processStartedAtIso": "2026-11-25T07:12:32.448Z",
     "firstLiveAtIso": "2026-11-25T07:12:32.477Z",
     "ticks": [
-      {
-        "atIso": "2026-12-18T06:00:42.286Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:02:42.283Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:04:42.295Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:06:42.327Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:08:42.316Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:10:42.348Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:12:42.341Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:14:42.357Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:16:42.366Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:18:42.378Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:20:42.419Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:22:42.405Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:24:42.415Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:26:42.432Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:28:42.440Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:30:42.459Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:32:42.466Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:34:42.467Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:36:42.486Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:38:42.495Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:40:42.521Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:42:42.520Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:44:42.536Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:46:42.546Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:48:42.541Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:50:42.559Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:52:42.558Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:54:42.572Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:56:42.587Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T06:58:42.591Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T07:00:42.619Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T07:02:42.615Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T07:04:42.629Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T07:06:42.647Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T07:08:42.653Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T07:10:42.671Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T07:12:42.675Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T07:14:42.687Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T07:16:42.705Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T07:18:42.711Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T07:20:42.727Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T07:22:42.733Z",
-        "status": "up"
-      },
-      {
-        "atIso": "2026-12-18T07:24:42.743Z",
-        "status": "up"
-      },
       {
         "atIso": "2026-12-18T07:26:42.762Z",
         "status": "up"
@@ -847,11 +675,183 @@
       {
         "atIso": "2026-12-18T11:58:43.511Z",
         "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:00:43.491Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:02:43.516Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:04:43.493Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:06:43.496Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:08:43.506Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:10:43.496Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:12:43.519Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:14:43.500Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:16:43.496Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:18:43.516Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:20:43.497Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:22:43.505Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:24:44.015Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:26:43.534Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:28:43.560Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:30:43.576Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:32:43.610Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:34:43.597Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:36:43.611Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:38:43.654Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:40:43.669Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:42:43.703Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:44:43.709Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:46:43.740Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:48:43.774Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:50:43.793Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T12:52:43.823Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T15:28:33.876Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T15:30:33.918Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T15:32:33.947Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T15:34:33.984Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T15:36:33.998Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T15:38:34.029Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T15:40:34.087Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T15:42:34.087Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T15:44:34.112Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T15:46:34.128Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T15:48:34.156Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T15:50:34.197Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T15:52:34.207Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T15:54:34.225Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T15:56:34.236Z",
+        "status": "up"
+      },
+      {
+        "atIso": "2026-12-18T15:58:34.246Z",
+        "status": "up"
       }
     ],
     "windowHours": 6,
     "intervalSec": 120
   },
-  "upStreakSec": 21481,
+  "upStreakSec": 30711,
   "players": []
 }
