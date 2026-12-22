@@ -89,6 +89,19 @@ This does **not** stop or remove `dragonwilds`. It never deletes the game volume
 2. Confirm game still runs: `docker compose -f C:\dragonwilds\docker-compose.yml ps`
 3. Your backup tarball remains the restore point
 
+## Enrichment (optional)
+
+Derive ranked holdings, growth vs the last published snapshot, uptime SLA, and
+player-pin stubs without Phase B:
+
+```powershell
+pnpm enrich
+# live collector:
+.\scripts\fetch-enrich-snapshot.ps1
+```
+
+Report lands in `logs/enrichment.json`. Live who-is-online still needs Phase B.
+
 ## Phase B (later)
 
 Live players + map dots require **RSDWServerAPI** inside the game process. Do another backup before that change.
