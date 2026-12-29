@@ -8,7 +8,9 @@
     "test": "pnpm -r test",
     "typecheck": "pnpm -r typecheck",
     "collector": "pnpm --filter @kottaiworld/collector start",
-    "web": "pnpm --filter @kottaiworld/web start"
+    "web": "pnpm --filter @kottaiworld/web start",
+    "enrich": "node scripts/enrich-snapshot.mjs",
+    "enrich:fetch": "node scripts/enrich-snapshot.mjs --url http://127.0.0.1:4100/api/snapshot"
   },
   "engines": {
     "node": ">=20"
